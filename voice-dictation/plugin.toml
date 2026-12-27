@@ -1,0 +1,6 @@
+id = "voice-dictation"
+name = "Voice Dictation"
+version = "1.2.0"
+contract = "1.22"
+description = "Local dictation: a microphone button in the composer records, transcribes with whisper.cpp and inserts the text."
+capabilities = ["microphone", "process"]
